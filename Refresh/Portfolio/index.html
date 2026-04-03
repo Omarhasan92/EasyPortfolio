@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Omar Hasan Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2>Omar</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button onclick="toggleDarkMode()">🌙</button>
+</nav>
+
+<!-- HEADER -->
+<section class="header" id="about">
+  <div class="text">
+    <h1>Omar Hasan</h1>
+    <p class="title">Frontend Developer</p>
+    <p>
+      I build modern, responsive, and user-friendly web applications.
+    </p>
+  </div>
+
+  <img src="OMAR BIG.jpg" id="profile-pic">
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <h2>Skills</h2>
+  <div class="skills-list">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>React</span>
+    <span>Git</span>
+    <span>TypeScript</span>
+  </div>
+</section>
+
+<!-- PROJECT -->
+<section class="projects" id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Users Fetch App</h3>
+    <p>Fetches users from API dynamically</p>
+    <button onclick="loadUsers()">Load Users</button>
+    <div id="users"></div>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<footer class="contact" id="contact">
+  <h2>Contact</h2>
+  <p>Email: omar@example.com</p>
+  <p>GitHub: github.com/Omarhasan92</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

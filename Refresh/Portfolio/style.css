@@ -1,0 +1,122 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+  transition: 0.3s;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #111;
+  color: white;
+  position: sticky;
+  top: 0;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #00aaff;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+
+#profile-pic {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+#profile-pic:hover {
+  transform: scale(1.1);
+}
+
+/* SKILLS */
+.skills {
+  padding: 60px;
+  background: white;
+}
+
+.skills-list {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.skills-list span {
+  background: #00aaff;
+  color: white;
+  padding: 10px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.skills-list span:hover {
+  background: black;
+}
+
+/* PROJECT CARD */
+.projects {
+  padding: 60px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+button {
+  padding: 10px;
+  background: #00aaff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* CONTACT */
+.contact {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+/* DARK MODE */
+.dark {
+  background: #111;
+  color: white;
+}
+
+.dark .skills,
+.dark .card {
+  background: #222;
+}
